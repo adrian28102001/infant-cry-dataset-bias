@@ -1,0 +1,8 @@
+# Datasets (third-party licences; download them yourself, see README)
+data/
+# Generated
+cache/
+cache_bl/
+run.log
+.venv/
+__pycache__/

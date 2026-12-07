@@ -1,0 +1,42 @@
+[
+ {
+  "fold": 0,
+  "best": {
+   "max_depth": 20,
+   "min_samples_leaf": 1
+  },
+  "seconds": 21.4
+ },
+ {
+  "fold": 1,
+  "best": {
+   "max_depth": 20,
+   "min_samples_leaf": 1
+  },
+  "seconds": 24.6
+ },
+ {
+  "fold": 2,
+  "best": {
+   "max_depth": 20,
+   "min_samples_leaf": 1
+  },
+  "seconds": 22.1
+ },
+ {
+  "fold": 3,
+  "best": {
+   "max_depth": 20,
+   "min_samples_leaf": 1
+  },
+  "seconds": 21.0
+ },
+ {
+  "fold": 4,
+  "best": {
+   "max_depth": 20,
+   "min_samples_leaf": 1
+  },
+  "seconds": 22.7
+ }
+]

@@ -1,0 +1,76 @@
+{
+ "models": {
+  "svm": {
+   "pr_auc_pooled": 0.99,
+   "pr_auc_esc_subset": 0.436,
+   "pr_auc_dac_at_2pct": 0.99,
+   "pr_auc_dac_at_2pct_p2_5_p97_5": [
+    0.984,
+    0.995
+   ],
+   "roc_auc_esc_subset": 0.89,
+   "roc_auc_dac_vs_esc_negatives": 1.0
+  },
+  "rf": {
+   "pr_auc_pooled": 0.991,
+   "pr_auc_esc_subset": 0.363,
+   "pr_auc_dac_at_2pct": 0.986,
+   "pr_auc_dac_at_2pct_p2_5_p97_5": [
+    0.977,
+    0.992
+   ],
+   "roc_auc_esc_subset": 0.925,
+   "roc_auc_dac_vs_esc_negatives": 0.999
+  },
+  "cnn": {
+   "pr_auc_pooled": 0.992,
+   "pr_auc_esc_subset": 0.389,
+   "pr_auc_dac_at_2pct": 0.979,
+   "pr_auc_dac_at_2pct_p2_5_p97_5": [
+    0.972,
+    0.985
+   ],
+   "roc_auc_esc_subset": 0.937,
+   "roc_auc_dac_vs_esc_negatives": 0.999
+  },
+  "yamnet_lr": {
+   "pr_auc_pooled": 0.977,
+   "pr_auc_esc_subset": 0.756,
+   "pr_auc_dac_at_2pct": 0.836,
+   "pr_auc_dac_at_2pct_p2_5_p97_5": [
+    0.814,
+    0.861
+   ],
+   "roc_auc_esc_subset": 0.976,
+   "roc_auc_dac_vs_esc_negatives": 0.991
+  },
+  "yamnet_zero": {
+   "pr_auc_pooled": 0.87,
+   "pr_auc_esc_subset": 0.75,
+   "pr_auc_dac_at_2pct": 0.508,
+   "pr_auc_dac_at_2pct_p2_5_p97_5": [
+    0.462,
+    0.552
+   ],
+   "roc_auc_esc_subset": 0.967,
+   "roc_auc_dac_vs_esc_negatives": 0.933
+  }
+ },
+ "snoring_clips_per_fold": {
+  "0": 8,
+  "1": 8,
+  "2": 8,
+  "3": 8,
+  "4": 8
+ },
+ "pca_explained_variance": {
+  "mfcc": [
+   0.333,
+   0.118
+  ],
+  "yamnet": [
+   0.671,
+   0.026
+  ]
+ }
+}

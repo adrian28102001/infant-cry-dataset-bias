@@ -1,0 +1,37 @@
+[
+ {
+  "fold": 0,
+  "best": {
+   "epochs": 10
+  },
+  "seconds": 478.6
+ },
+ {
+  "fold": 1,
+  "best": {
+   "epochs": 9
+  },
+  "seconds": 461.5
+ },
+ {
+  "fold": 2,
+  "best": {
+   "epochs": 11
+  },
+  "seconds": 529.8
+ },
+ {
+  "fold": 3,
+  "best": {
+   "epochs": 3
+  },
+  "seconds": 1295.8
+ },
+ {
+  "fold": 4,
+  "best": {
+   "epochs": 2
+  },
+  "seconds": 116.4
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "fold": 0,
+  "best": {
+   "svc__C": 1,
+   "svc__gamma": "scale"
+  },
+  "seconds": 40.4
+ },
+ {
+  "fold": 1,
+  "best": {
+   "svc__C": 1,
+   "svc__gamma": "scale"
+  },
+  "seconds": 34.5
+ },
+ {
+  "fold": 2,
+  "best": {
+   "svc__C": 1,
+   "svc__gamma": "scale"
+  },
+  "seconds": 35.4
+ },
+ {
+  "fold": 3,
+  "best": {
+   "svc__C": 1,
+   "svc__gamma": "scale"
+  },
+  "seconds": 35.1
+ },
+ {
+  "fold": 4,
+  "best": {
+   "svc__C": 10,
+   "svc__gamma": "scale"
+  },
+  "seconds": 31.3
+ }
+]
